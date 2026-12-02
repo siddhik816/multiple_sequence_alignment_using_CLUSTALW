@@ -1,22 +1,22 @@
 # Multiple Sequence Alignment Using CLUSTALW
 
-## Overview
+## About the Project
 
-This practical describes the multiple sequence alignment of insulin protein sequences from five different species using CLUSTALW. The resulting alignment was examined to identify conserved and variable amino acid positions. Jalview was used to visualize the alignment, and PhyML was used to generate a phylogram.
+This project explores similarities and differences between insulin protein sequences from five different species using multiple sequence alignment (MSA).
 
-## Objective
+I used CLUSTALW to compare the sequences, Jalview to examine conserved and variable regions, and PhyML to explore the evolutionary relationships suggested by the aligned sequences.
 
-To compare insulin protein sequences from different species using multiple sequence alignment and examine sequence conservation and the relationships represented by the resulting guide tree and phylogram.
+The project helped me gain practical exposure to protein sequence analysis and understand how bioinformatics tools can be used to study sequence conservation.
 
-## Tools and Resources
+## What I Explored
 
-- **GenomeNet / CLUSTALW** — submission of protein sequences and multiple sequence alignment.
-- **Jalview** — colour-coded visualization of the aligned sequences.
-- **PhyML** — phylogenetic tree construction using a maximum-likelihood approach.
+- Comparison of insulin protein sequences across five species.
+- Identification of conserved and variable amino acid positions.
+- Understanding sequence similarity through multiple sequence alignment.
+- Visualization and interpretation of aligned sequences.
+- Exploring evolutionary relationships using a phylogenetic tree.
 
-## Dataset
-
-The analysis used insulin protein sequences from five species:
+## Species Included
 
 - *Homo sapiens*
 - *Aplysia californica*
@@ -24,45 +24,51 @@ The analysis used insulin protein sequences from five species:
 - Ostrich
 - Elephant
 
-The sequence lengths reported in the practical were 110, 156, 51, 51 and 51 amino acids, respectively.
+## Tools Used
 
-## Methodology
+| Tool | Purpose |
+|---|---|
+| [CLUSTALW](https://www.genome.jp/tools-bin/clustalw) | Multiple sequence alignment |
+| [Jalview](https://www.jalview.org/) | Alignment visualization |
+| [PhyML](http://www.atgc-montpellier.fr/phyml/) | Phylogenetic tree construction |
 
-1. The five insulin protein sequences were prepared in Pearson (FASTA) format.
-2. The sequences were submitted to the CLUSTALW service through GenomeNet.
-3. Pairwise and multiple sequence alignment parameters were selected.
-4. The alignment output and pairwise scores were examined.
-5. The alignment was visualized using Jalview.
-6. A phylogram was generated using PhyML and examined alongside the guide tree.
+## Workflow
 
-## Results
+1. Collected insulin protein sequences from different species.
+2. Submitted the sequences to CLUSTALW for multiple sequence alignment.
+3. Examined pairwise similarities and the resulting alignment.
+4. Visualized conserved and variable regions using Jalview.
+5. Used the aligned sequences to generate a phylogenetic tree with PhyML.
+6. Reviewed the outputs to understand similarities and differences among the selected sequences.
 
-The practical reported the following pairwise alignment scores:
+## Key Observations
 
-| Sequence pair | Alignment score |
-|---|---:|
-| 1:3 | 96 |
-| 1:5 | 96 |
-| 3:5 | 92 |
-| 1:2 | 19 |
+- The alignment revealed conserved and variable regions across the selected insulin sequences.
+- Some sequence pairs showed higher alignment scores than others.
+- Jalview helped visualize similarities and differences at individual amino acid positions.
+- The phylogenetic tree provided an additional way to explore relationships among the sequences.
 
-The guide-tree output displayed group scores of 807, 796, 753 and 377, with a reported total multiple-alignment score of 2135.
+*Note: Alignment scores indicate alignment quality and are not equivalent to percentage sequence identity.*
 
-The alignment output showed identical, strongly similar and weakly similar amino acid positions, as well as variable positions and gaps. The Jalview visualization provided a colour-coded view of these alignment features.
+## What I Learned
 
-## Interpretation
+Through this project, I gained hands-on experience with:
 
-The alignment allowed comparison of conserved and variable amino acid positions across the five input sequences. Identical or similar positions may indicate residues that have been retained across the selected sequences, while variable positions show differences among them. Gaps were included in the alignment to accommodate insertions or deletions.
+- Working with protein FASTA sequences.
+- Performing multiple sequence alignment.
+- Interpreting conserved and variable amino acid positions.
+- Using bioinformatics tools for sequence visualization.
+- Understanding the basic workflow of phylogenetic analysis.
 
-The guide tree was used to determine the progressive alignment order. Its displayed groupings are part of the alignment workflow and should not, by themselves, be interpreted as separate evolutionary groups. The PhyML phylogram displayed the relationships inferred from the submitted sequences.
+## Project Scope
 
-Alignment scores are program-specific scores and are not percentages of sequence identity. The phylogenetic interpretation is limited by the small dataset and the differences in reported sequence lengths.
+This was a small-scale exploratory project using five insulin protein sequences. The observations are limited to the selected sequences and should not be treated as a comprehensive evolutionary study.
 
-## Repository Contents
+## Databases & Resources
 
-- **Multiple Sequence Alignment Using CLUSTALW.docx** — practical report containing the procedure, output figures, interpretation, discussion and conclusion.
-- **README.md** — project overview, tools, workflow and summary of the reported results.
+The following resources and tools were used during the project:
 
-## Conclusion
-
-Multiple sequence alignment of insulin protein sequences from five species was performed using CLUSTALW. Conserved and variable amino acid positions were examined, and the alignment was visualized using Jalview. The guide tree and PhyML phylogram were used to explore the relationships represented by the sequence data.
+- **NCBI Protein Database:** For retrieving insulin protein sequences.
+- **GenomeNet CLUSTALW:** For performing multiple sequence alignment.
+- **Jalview:** For visualizing and examining the aligned sequences.
+- **PhyML:** For constructing a maximum-likelihood phylogenetic tree.
